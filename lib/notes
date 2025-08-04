@@ -1,0 +1,46 @@
+
+user - login, email-password => email , password => home screen
+
+already login -> store
+
+- mysql, sqflite, mongodb,
+
+data persistence - locally device save -> note, todo
+
+types of data persistence
+    1. shared preferences - primitive data types
+    2. sqlite - relational database
+    3. sqflite 
+    4. hive - no sql, lightweight
+    5. object box
+
+local db - follow pattern - data models, database connection helper classes
+        - crud -> create,read, update, delete
+
+Shared preferences
+    - simple settings, configuration
+    - light weight
+    - primitive type
+
+    - login example
+        - splash screen
+        - login screen
+        - home screen 
+    
+            - app launch -> splash screen -> login -> data - save -> home screen -> logout
+            - splash screen -> home screen - loggedin
+
+        - key - value
+        - static const string _nameKey = 'name';
+        - sharedpref obj = sharedpref.getinstance;
+        - obj.getString();
+
+
+        string _name = 'sreehari';
+        string get name => _name;
+
+        string bool _isLoggedIn = 'isLoggedIn';
+        sharedpref obj = sharedpref.getinstance;
+        obj.getBool(_isLoggedIn);
+        obj.setBool(_isLoggedIn, true);
+            
